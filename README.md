@@ -1,4 +1,4 @@
-# Hi, I'm Abhi (Gopi Abhiram Vishal) 👋  
+# Hi, I'm Abhi👋  
 
 AI-focused engineer with a strong foundation in **Machine Learning, Robotics (ROS2), and Applied AI systems**, backed by full-stack software experience.  
 I enjoy building **end-to-end intelligent systems** — from data and models to real-world deployment on robots and production software.
